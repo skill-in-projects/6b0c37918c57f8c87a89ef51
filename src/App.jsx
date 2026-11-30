@@ -1,6 +1,7 @@
 import { HashRouter, Link, Route, Routes } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Playground from './pages/Playground.jsx'
+import Restaurant from './pages/Restaurant.jsx'
 import './App.css'
 
 // Pages use HashRouter so each one has its own address (for example #/playground).
@@ -11,11 +12,13 @@ export default function App() {
         <Link to="/" className="brand">Pet Playground</Link>
         <nav>
           <Link to="/playground">Playground</Link>
+          <Link to="/restaurant">Bird Restaurant</Link>
         </nav>
       </header>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/playground" element={<Playground />} />
+        <Route path="/restaurant" element={<Restaurant />} />
       </Routes>
     </HashRouter>
   )

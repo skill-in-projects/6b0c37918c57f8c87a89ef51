@@ -1,12 +1,19 @@
 # Pet Playground: project notes
 
 ## What the app is for
-A cheerful place to care for virtual pets (pet, feed, play). Built for the owner to try out ideas.
+A cheerful app with two parts built for the owner to try out ideas:
+- A place to care for virtual pets (pet, feed, play).
+- A Bird Restaurant with a rule: human guests can only order bird meat (served by the waiters),
+  and bird guests can only order bird food.
 
 ## Main screens
-- Home (`/`): title, short intro and a button to open the playground.
+- Home (`/`): title, short intro and two buttons: open the playground, visit the Bird Restaurant.
 - Playground (`#/playground`): three sample pets (Mochi the cat, Biscuit the dog, Pip the rabbit).
   Each has Happy and Full meters and three buttons: Pet, Feed, Play.
+- Bird Restaurant (`#/restaurant`): a table of up to 6 seats. Add human or bird guests, tap dishes from
+  their own menu, see each seat's bill and the table total. Clear an order or remove a guest.
+  Menus: bird meat for humans (Roast Chicken, Duck Confit, Turkey Club, Chicken Wings, Goose Ragu);
+  bird food for birds (Millet Mix, Sunflower Seeds, Mealworm Snack, Berry Bowl, Nectar Sip).
 
 ## API endpoints
 None yet. The app works on its own.
@@ -15,6 +22,9 @@ None yet. The app works on its own.
 - The Playground's meters are kept only in page state (React state). They reset when the page reloads.
   Next to them the page shows "Not saved yet: upgrade to keep your changes".
   After upgrading, switch these to real saving.
+- The Bird Restaurant table is also page state only and resets on reload.
 
 ## Decisions
 - Start with sample pets only; users can add their own pets later if they ask.
+- The Bird Restaurant was added as a second part of the app (not a replacement for the pets).
+- Restaurant rule lives in one place (`canOrder` in `src/pages/Restaurant.jsx`): a dish's `for` field must match the guest's type.
