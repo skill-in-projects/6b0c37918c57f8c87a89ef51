@@ -3,8 +3,8 @@
 ## What the app is for
 A cheerful app with two parts built for the owner to try out ideas:
 - A place to care for virtual pets (pet, feed, play).
-- A Bird Restaurant with a rule: human guests can only order bird meat (served by the waiters),
-  and bird guests can only order bird food.
+- A Bird Restaurant with a rule: the waiters are birds, and human guests can only order them
+  (Chicken, Duck, Turkey, Goose, Quail Waiter). Bird guests can only order bird food.
 
 ## Main screens
 - Home (`/`): title, short intro and two buttons: open the playground, visit the Bird Restaurant.
@@ -12,7 +12,7 @@ A cheerful app with two parts built for the owner to try out ideas:
   Each has Happy and Full meters and three buttons: Pet, Feed, Play.
 - Bird Restaurant (`#/restaurant`): a table of up to 6 seats. Add human or bird guests, tap dishes from
   their own menu, see each seat's bill and the table total. Clear an order or remove a guest.
-  Menus: bird meat for humans (Roast Chicken, Duck Confit, Turkey Club, Chicken Wings, Goose Ragu);
+  Menus: the waiter birds for humans (Chicken, Duck, Turkey, Goose, Quail Waiter);
   bird food for birds (Millet Mix, Sunflower Seeds, Mealworm Snack, Berry Bowl, Nectar Sip).
 
 ## API endpoints

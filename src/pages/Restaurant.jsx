@@ -1,13 +1,13 @@
 import { useState } from 'react'
 
-// Each dish is for one kind of guest only: 'human' dishes are bird meat (served by the waiters),
-// 'bird' dishes are bird food.
+// Each dish is for one kind of guest only: 'human' dishes are our waiters, who are birds
+// (humans eat them), 'bird' dishes are bird food.
 const MENU = [
-  { id: 'roast-chicken', name: 'Roast Chicken', price: 14, for: 'human' },
-  { id: 'duck-confit', name: 'Duck Confit', price: 22, for: 'human' },
-  { id: 'turkey-club', name: 'Turkey Club', price: 11, for: 'human' },
-  { id: 'chicken-wings', name: 'Chicken Wings', price: 9, for: 'human' },
-  { id: 'goose-ragu', name: 'Goose Ragu', price: 19, for: 'human' },
+  { id: 'chicken-waiter', name: 'Chicken Waiter', price: 14, for: 'human' },
+  { id: 'duck-waiter', name: 'Duck Waiter', price: 22, for: 'human' },
+  { id: 'turkey-waiter', name: 'Turkey Waiter', price: 11, for: 'human' },
+  { id: 'goose-waiter', name: 'Goose Waiter', price: 19, for: 'human' },
+  { id: 'quail-waiter', name: 'Quail Waiter', price: 9, for: 'human' },
   { id: 'millet-mix', name: 'Millet Mix', price: 3, for: 'bird' },
   { id: 'sunflower-seeds', name: 'Sunflower Seeds', price: 4, for: 'bird' },
   { id: 'mealworm-snack', name: 'Mealworm Snack', price: 5, for: 'bird' },
@@ -16,7 +16,7 @@ const MENU = [
 ]
 
 const GUESTS = {
-  human: { label: 'Human guest', emoji: '🧑', menuTitle: 'Bird meat, from the waiters' },
+  human: { label: 'Human guest', emoji: '🧑', menuTitle: 'Our waiters, who are birds' },
   bird: { label: 'Bird guest', emoji: '🐦', menuTitle: 'Bird food, for birds only' },
 }
 
@@ -69,7 +69,7 @@ export default function Restaurant() {
     <main className="page">
       <h1>Bird Restaurant</h1>
       <p className="lead">
-        Human guests can only order bird meat, and bird guests can only order bird food. Nothing crosses over.
+        Human guests can only order our waiters, who are birds. Bird guests can only order bird food. Nothing crosses over.
       </p>
       <div className="actions">
         <button type="button" onClick={() => addSeat('human')} disabled={seats.length >= MAX_SEATS}>
