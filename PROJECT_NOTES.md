@@ -15,8 +15,12 @@ A cheerful app with two parts built for the owner to try out ideas:
   Menus: the waiter birds for humans (Chicken, Duck, Turkey, Goose, Quail Waiter);
   bird food for birds (Millet Mix, Sunflower Seeds, Mealworm Snack, Berry Bowl, Nectar Sip).
 
+- Ask the Waiter (`#/waiter`): a chat with Chirp, the waiter bird. Chirp answers menu questions in a
+  cheerful voice. Each message uses AI credits. The chat is kept only on the page and resets on reload.
+
 ## API endpoints
-None yet. The app works on its own.
+- POST `/api/chat/waiter`: body `{ message, history }` (history = earlier turns, role "guest" or "waiter").
+  Returns `{ reply }`. Calls Gemini through the backend only. Platform refusals keep their `code` and `error`.
 
 ## Trial notes
 - The Playground's meters are kept only in page state (React state). They reset when the page reloads.

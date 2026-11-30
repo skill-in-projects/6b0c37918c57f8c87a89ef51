@@ -1,9 +1,10 @@
 {
   "name": "Pet Playground",
-  "brief": "A cheerful app for caring for virtual pets, with Happy and Full meters that change when you pet, feed or play. It also has a Bird Restaurant where a table of human and bird guests place orders, each kind of guest only able to order its own food. The restaurant's waiters are birds, and human guests order from them. Visitors use the Home page to open either the Playground or the Restaurant.",
+  "brief": "A cheerful app for caring for virtual pets, with Happy and Full meters that change when you pet, feed or play. It also has a Bird Restaurant where a table of human and bird guests place orders, each kind of guest only able to order its own food. The restaurant's waiters are birds, and human guests order from them. A chat with Chirp, the waiter bird, answers guests' menu questions. Visitors use the Home page to open the Playground or the Restaurant, and the top menu links to the chat.",
   "pages": [
     {"name": "Home", "path": "/"},
     {"name": "Playground", "path": "/#/playground"},
-    {"name": "Bird Restaurant", "path": "/#/restaurant"}
+    {"name": "Bird Restaurant", "path": "/#/restaurant"},
+    {"name": "Ask the Waiter", "path": "/#/waiter"}
   ]
 }

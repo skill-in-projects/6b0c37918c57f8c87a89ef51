@@ -207,3 +207,64 @@ body {
 .bill {
   font-weight: 700;
 }
+
+.chat {
+  max-width: 640px;
+  margin: 20px auto 0;
+  background: var(--color-surface);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.08);
+}
+
+.chat-log {
+  display: grid;
+  gap: 10px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.chat-bubble {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #fdf4ff;
+  text-align: left;
+}
+
+.chat-bubble.guest {
+  justify-self: end;
+  background: #f3e8ff;
+}
+
+.chat-bubble p {
+  margin: 4px 0 0;
+}
+
+.chat-name {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chat-error {
+  color: #b91c1c;
+  margin: 12px 0 0;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #f0d9fb;
+  border-radius: 10px;
+  font: inherit;
+}
+
+.chat-form button {
+  padding: 10px 16px;
+}
